@@ -1,0 +1,15 @@
+{
+  "name": "hyperion-perp-guard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Original zero-dependency low-drawdown MPPM(gamma=10) crypto perpetuals bot for predicted-perps-week-01",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "verify": "node verify.mjs",
+    "dry-run": "node bot.mjs --dry-run",
+    "bind": "node bind.mjs"
+  }
+}

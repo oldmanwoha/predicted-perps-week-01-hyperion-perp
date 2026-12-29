@@ -1,0 +1,29 @@
+{
+  "bound": false,
+  "note": "UNBOUND DEVELOPMENT TEMPLATE - deliberately invalid. Run `node bind.mjs` (real fresh agent, make.fun account id, API key) to overwrite this file with a signed bind receipt. Never submit this file as an entry.",
+  "handle": "<UNBOUND-TEMPLATE>",
+  "order": {
+    "id": "<not-a-real-order-id>",
+    "client_order_id": "mf1:not-a-real-bind-nonce",
+    "agent_id": "<not-a-real-agent-id>",
+    "symbol": "BTC-USD",
+    "asset_class": "crypto",
+    "side": "buy",
+    "type": "limit",
+    "qty": "0.0001",
+    "limit_price": "1",
+    "time_in_force": "gtc",
+    "status": "template",
+    "filled_qty": "0",
+    "fees": "0"
+  },
+  "receipt": {
+    "version": 1,
+    "log_origin": "predicted.gg/log",
+    "agent_id": "<not-a-real-agent-id>",
+    "order_id": "<not-a-real-order-id>",
+    "client_order_id": "mf1:not-a-real-bind-nonce",
+    "signature": "<NOT-A-REAL-SIGNATURE>",
+    "body_hash": "<not-a-real-body-hash>"
+  }
+}
